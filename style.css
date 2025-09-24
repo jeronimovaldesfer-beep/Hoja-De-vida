@@ -1,0 +1,20 @@
+body {
+  background-color: rgb(159, 226, 235);
+}
+h1 {
+  color: blue;
+}
+.celda{
+    color: red;
+}
+.boton{
+    color: rgb(82, 73, 73);
+}
+.gato{
+    color: rgb(6, 228, 106);
+}
+
+#id{
+    color: rgb(255, 255, 255);
+}
+
